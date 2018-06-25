@@ -7,6 +7,7 @@ Talks
 =====
 - M. Sozeau: checker and proving proof erasure for CertiCoq
 - A. Guéneau and J.H. Jourdan: universe constraint checking
+- T. Winterhalter: ETT to ITT to (Template)Coq
 
 Potential Topics?
 =================
