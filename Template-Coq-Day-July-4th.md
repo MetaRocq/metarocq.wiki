@@ -6,13 +6,13 @@ I don't want to push anyone so add yourself as you like to the talk list!
 Talks
 =====
 - M. Sozeau: checker and proving proof erasure for CertiCoq
+- A. Guéneau and J.H. Jourdan: universe constraint checking
 
 Potential Topics?
 =================
 - S. Boulier, C. Cohen: translations (e.g. parametricity)
 - T. Winterhalter: ETT to ITT to Coq, elimination principles 
 - Y. Forster, G. Smolka et al: Computability/Complexity theory of weak-Cbv calculi and relation between reduction relations and abstract machines.
-- A. Guéneau and J.H. Jourdan: universe constraint checking
 - C. Mangin: positivity and guard condition
 
 Participants (especially for non-Inria-Paris people, I'll have to send a list)
