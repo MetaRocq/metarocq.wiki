@@ -14,3 +14,8 @@ Potential Topics?
 - Y. Forster, G. Smolka et al: Computability/Complexity theory of weak-Cbv calculi and relation between reduction relations and abstract machines.
 - A. Guéneau and J.H. Jourdan: universe constraint checking
 - C. Mangin: positivity and guard condition
+
+Participants (especially for non-Inria-Paris people, I'll have to send a list)
+============
+- Matthieu Sozeau
+- ...
