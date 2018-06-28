@@ -21,3 +21,4 @@ Participants (especially for non-Inria-Paris people, I'll have to send a list)
 - Matthieu Sozeau
 - Théo Winterhalter
 - Cyprien Mangin
+- Nicolas Tabareau
