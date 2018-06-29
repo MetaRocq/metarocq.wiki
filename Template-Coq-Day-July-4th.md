@@ -11,7 +11,7 @@ Talks
 
 Potential Topics?
 =================
-- S. Boulier, C. Cohen: translations (e.g. parametricity)
+- S. Boulier, C. Cohen: translations (e.g. parametricity) -> I [Simon] can do an informal presentation
 - T. Winterhalter: ETT to ITT to Coq, elimination principles 
 - Y. Forster, G. Smolka et al: Computability/Complexity theory of weak-Cbv calculi and relation between reduction relations and abstract machines.
 - C. Mangin: positivity and guard condition
@@ -22,3 +22,4 @@ Participants (especially for non-Inria-Paris people, I'll have to send a list)
 - Théo Winterhalter
 - Cyprien Mangin
 - Nicolas Tabareau
+- Simon Boulier
