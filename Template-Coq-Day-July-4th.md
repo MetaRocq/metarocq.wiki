@@ -14,6 +14,10 @@ Schedule
 - 13: Lunch, at le Repaire 
 - Afternoon: open discussion/hackaton
 
+At 7pm, there is the first Coq Meetup happening at Mines ParisTech:
+
+  https://www.meetup.com/fr-FR/Coq-Users-in-PariS/events/251951527/
+
 Participants (especially for non-Inria-Paris people, I'll have to send a list)
 ============
 - Matthieu Sozeau
