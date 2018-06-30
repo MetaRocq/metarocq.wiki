@@ -10,10 +10,7 @@ Talks
 - T. Winterhalter: ETT to ITT to (Template)Coq
 - C. Mangin: positivity and guard condition
 - S. Boulier: translations (e.g. parametricity)
-
-Potential Topics?
-=================
-- Y. Forster, G. Smolka et al: Computability/Complexity theory of weak-Cbv calculi and relation between reduction relations and abstract machines.
+- Y. Forster: Extraction to cbv lambda-calculus
 
 Participants (especially for non-Inria-Paris people, I'll have to send a list)
 ============
@@ -22,3 +19,4 @@ Participants (especially for non-Inria-Paris people, I'll have to send a list)
 - Cyprien Mangin
 - Nicolas Tabareau
 - Simon Boulier
+- Yannick Forster
