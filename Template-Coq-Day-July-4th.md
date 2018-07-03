@@ -26,3 +26,4 @@ Participants (especially for non-Inria-Paris people, I'll have to send a list)
 - Nicolas Tabareau
 - Simon Boulier
 - Yannick Forster
+- Maxime Dénès
