@@ -27,3 +27,7 @@ Participants (especially for non-Inria-Paris people, I'll have to send a list)
 - Simon Boulier
 - Yannick Forster
 - Maxime Dénès
+- Armaël Guéneau
+- Jacques-Henry Jourdan
+- Eric Tanter
+- 
