@@ -30,4 +30,4 @@ Participants (especially for non-Inria-Paris people, I'll have to send a list)
 - Armaël Guéneau
 - Jacques-Henry Jourdan
 - Eric Tanter
-- 
+- Vadim Zaliva
