@@ -17,3 +17,4 @@ This is a list of potential plugins one could write using Template Coq. Feel fre
 - Haskell-style deriving of an ordering relation, e.g. `Ord`
 - Polynomial representations of inductive types
 - Record-based (Negative) presentation of indexed coinductive types ([discussion on zulip](https://coq.zulipchat.com/#narrow/stream/237977-Coq-users/topic/Indexed.20Coinductive.20Types/near/228918511))
+- Graph relations for functions, similar to what Equations does or similar to what is asked for [here](https://coq.discourse.group/t/can-the-equations-plugin-generate-a-graph-that-does-not-reference-the-original-function/1445)
