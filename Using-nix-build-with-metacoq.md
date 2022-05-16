@@ -24,7 +24,7 @@ $ ./.nix/cachedMake.sh
 Otherwise to build locally
 
 ```
-nix-build
+$ nix-build
 ```
 
 # Configuration
