@@ -7,6 +7,7 @@ Work In Progress
 See https://nixos.org/download.html.
 
 For MetaCoq development purpose, a single user installation is enough.
+On MacOS, you don't have a choice and must setup a multi-user installation.
 
 ## Step 2: Setup cachix
 
