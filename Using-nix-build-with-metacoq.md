@@ -37,6 +37,18 @@ Otherwise you can build locally with
 $ nix-build
 ```
 
+## Step 4: Using an editor
+
+Editors need to set up their environment variables correctly.
+
+### VSCode
+
+From a nix-shell, running `code .vscode/metacoq.code-workspace` from the top directory seem to work well for a globally installed vscode/vscodium (not necessarily with nix).
+
+### Emacs
+
+`coq-nix-toolbox` also comes with a `--arg withEmacs true` parameter that can be passed to nix-shell to bring in emacs (but paths might still need to be setup).
+
 
 # Configuration
 
