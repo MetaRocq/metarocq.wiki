@@ -6,6 +6,8 @@ Work In Progress
 
 See https://nixos.org/download.html.
 
+For MetaCoq development purpose, a single user installation is enough.
+
 ## Step 2: Setup cachix
 
 ```
@@ -14,18 +16,26 @@ $ nix-env -iA nixpkgs.cachix && cachix use coq && cachix use coq-community && ca
 
 ## Step 3: Build your branch
 
-From the top directory of metacoq, issue one of the following commands.
+Pull a MetaCoq branch with nix set up (the top directory should contain a `default.nix` file and a `.nix` subdirectory.
 
-In order to retrieve the artifacts built by the CI:
+
+From the top directory of metacoq, enter a nix-environment (this will either download the CIed artifacts if they exists or build everything):
+
+```
+$ nix-shell
+```
+
+Then to retrieve the `.vo` artifacts built by the CI, run the following script (still from the top directory):
 ```
 $ ./.nix/cachedMake.sh
 ```
 
-Otherwise to build locally
+Otherwise you can build locally with
 
 ```
 $ nix-build
 ```
+
 
 # Configuration
 
