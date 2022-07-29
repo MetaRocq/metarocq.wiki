@@ -1,4 +1,4 @@
-```
+```coq
 (* General imports to work with TemplateMonad *)
 From MetaCoq.Template Require Import All.
 From MetaCoq Require Import bytestring.
