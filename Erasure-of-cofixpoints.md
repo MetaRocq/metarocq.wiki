@@ -1,0 +1,5 @@
+We describe the state and challenges of translating cofix points and coinductive types to fixpoints.
+
+- The current translation in ECoInductiveToInductive just adds à `fun _ =>` in front of coinductive constructors (fully applied) to thunk them and applies tBox to coinductive scrutinees at cases. tCoFix then translates directly to tFix. This is empirically correct: à cofixpoint can only make recursive calls under a constructor, so evaluation is naturally stuck at the introduced thunk when unfolding the fixpoint. When we force that thunk, we will get a constructor and its corecursive arguments will be stuck again, after reducing the fixpoint in a finite number of steps.
+
+The problem with this translation is that coinductive values in the source language are not values in the target: a cofixpoint applied to any number of arguments is always a value, but an applied fixpoint might not be. If we use guarded fixpoints then the only values are partial applications of the fixpoint that don’t include its recursive argument. If we use unguarded fixpoints then only unapplied fixp
