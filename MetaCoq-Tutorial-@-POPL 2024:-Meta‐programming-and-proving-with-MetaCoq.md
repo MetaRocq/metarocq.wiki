@@ -54,3 +54,4 @@ If you know in advance that you are attending the tutorial, we kindly ask you to
 
 - Tomas Diaz, in person
 - Mara Malewski, in person
+- Son Ho, in person
