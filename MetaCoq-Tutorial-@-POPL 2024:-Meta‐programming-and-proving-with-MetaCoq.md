@@ -1,4 +1,4 @@
-*Date:* January 14th
+*Date:* Sunday, January 14th
 
 *Time:* 09:00 - 12:30
 
