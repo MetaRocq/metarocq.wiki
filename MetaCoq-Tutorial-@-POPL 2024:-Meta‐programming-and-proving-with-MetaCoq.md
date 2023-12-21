@@ -56,3 +56,5 @@ If you know in advance that you are attending the tutorial, we kindly ask you to
 - Mara Malewski, in person
 - Son Ho, in person
 - Dominique Larchey-Wendling, online
+- Mukesh Tiwari, online
+- Neea Rusch, online
