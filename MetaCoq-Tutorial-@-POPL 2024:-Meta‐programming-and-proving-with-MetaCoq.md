@@ -59,3 +59,4 @@ If you know in advance that you are attending the tutorial, we kindly ask you to
 - Mukesh Tiwari, online
 - Neea Rusch, online
 - Ian Shillito, online
+- Julin Shaji, online
