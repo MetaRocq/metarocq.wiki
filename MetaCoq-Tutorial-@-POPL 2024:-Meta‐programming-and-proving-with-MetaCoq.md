@@ -61,3 +61,8 @@ If you know in advance that you are attending the tutorial, we kindly ask you to
 - Ian Shillito, online
 - Julin Shaji, online
 - Arpan Agrawal, online
+- Sorin Stratulat, online
+- Yakir Forman, online
+- Tephilla Prince, online
+- Puneet Gill, online
+- Milad Ketabi, online
