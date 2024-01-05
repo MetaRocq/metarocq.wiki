@@ -60,3 +60,4 @@ If you know in advance that you are attending the tutorial, we kindly ask you to
 - Neea Rusch, online
 - Ian Shillito, online
 - Julin Shaji, online
+- Arpan Agrawal, online
