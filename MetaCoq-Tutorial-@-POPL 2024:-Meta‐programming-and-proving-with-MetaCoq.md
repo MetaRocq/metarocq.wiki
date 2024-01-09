@@ -66,3 +66,4 @@ If you know in advance that you are attending the tutorial, we kindly ask you to
 - Tephilla Prince, online
 - Puneet Gill, online
 - Milad Ketabi, online
+- Julio di Egidio, online
