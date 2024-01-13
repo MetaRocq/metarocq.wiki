@@ -30,7 +30,7 @@ Please send an [email](mailto:yannick.forster@inria.fr) before Friday, January 1
 
 ## MetaCoq installation instructions
 
-We require all users to install the `coq-metacoq-template` package via `opam`. (Exact version TBA)
+We require all users to install the `coq-metacoq-template` package via `opam`. Version `1.2.1+8.17` or `1.2.1+8.18` are preferred.
 
 If you do not have Coq installed yet, we recommend using the [Coq platform](https://coq.inria.fr/download) to install.
 
