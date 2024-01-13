@@ -67,3 +67,4 @@ If you know in advance that you are attending the tutorial, we kindly ask you to
 - Puneet Gill, online
 - Milad Ketabi, online
 - Julio Di Egidio, online
+- Jan Menz, in person
