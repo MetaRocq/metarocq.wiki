@@ -69,3 +69,4 @@ If you know in advance that you are attending the tutorial, we kindly ask you to
 - Julio Di Egidio, online
 - Jan Menz, in person
 - Mario Carneiro, online
+- Tadeusz Litak, online
